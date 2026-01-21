@@ -10,7 +10,7 @@ interface CardProps{
 export default function Card({className, img, title, text}: CardProps) {
   return (
     <main>
-      <div className={`flex items-start flex-col bg-black border-[0.06rem] border-gray-800 w-45 md:w-80 h-min rounded-[24px] md:rounded-[32px] p-2.5 md:p-5 transition-all duration-300 hover:scale-102 cursor-pointer ${className}`}>
+      <div className={`flex items-start flex-col mb-2 md:mb-10 break-inside-avoid bg-black border-[0.06rem] border-gray-800 w-45 md:w-80 h-min rounded-[24px] md:rounded-[32px] p-2.5 md:p-5 transition-all duration-300 hover:scale-102 cursor-pointer ${className}`}>
         <Image
           src={img}
           alt="image"
