@@ -1,5 +1,5 @@
 import Card from "./components/card";
-import ButtonSlide from "./components/buttonSlide";
+import ButtonSlide from "./components/button";
 
 export default function Home() {
   return (
