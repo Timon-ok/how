@@ -7,7 +7,7 @@ interface CardWrapperProps {
     children: ReactElement[];
 }
 
-export default function CardWrapper({ children }){
+export default function CardWrapper({ children }: CardWrapperProps){
     const [cards, setCards] = useState(children);
 
     return(
@@ -15,7 +15,7 @@ export default function CardWrapper({ children }){
             axis="y"
             values={cards}
             onReorder={setCards}
-            className="flex flex-col"
+            className="flex flex-col gap-4"
         >
             {cards.map((card, index) => (
                 <Reorder.Item key={index} value={card} className="cursor-grab active:cursor-grabbing">
