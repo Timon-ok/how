@@ -1,10 +1,10 @@
 import Image from "next/image";
 
 interface CardProps{
-    className?: string;
-    img: string;
-    title: string;
-    text: string;
+  className?: string;
+  img: string;
+  title: string;
+  text: string;
 }
 
 export default function Card({className, img, title, text}: CardProps) {
