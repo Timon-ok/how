@@ -1,6 +1,6 @@
 interface TextProps {
-    className?: String,
-    text?: String
+    className?: string;
+    text?: string;
 }
 
 export default function Text({className, text }: TextProps){
